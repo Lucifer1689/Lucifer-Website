@@ -1,0 +1,582 @@
+{
+  "site": {
+    "name": "Lucifer 工具箱",
+    "tagline": "好用、干净、持续更新的在线工具箱",
+    "description": "把常用的 AI、开发、设计、效率、系统和 EVE 工具收进一个页面，打开就能用。",
+    "author": "Lucifer1689",
+    "repo": "https://github.com/Lucifer1689/Lucifer-Website"
+  },
+  "quickLinks": [
+    {
+      "name": "豆包",
+      "url": "https://www.doubao.com/",
+      "desc": "AI 助手",
+      "badge": "豆",
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "zKillboard",
+      "url": "https://zkillboard.com/",
+      "desc": "EVE 击杀榜",
+      "badge": "zK",
+      "color": "#f43f5e"
+    },
+    {
+      "name": "Dotlan",
+      "url": "https://evemaps.dotlan.net/",
+      "desc": "EVE 星图",
+      "badge": "DL",
+      "color": "#0ea5e9"
+    },
+    {
+      "name": "EVE Ref",
+      "url": "https://everef.net/",
+      "desc": "EVE 数据库",
+      "badge": "ER",
+      "color": "#f59e0b"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "desc": "代码托管",
+      "badge": "GH",
+      "color": "#24292f"
+    },
+    {
+      "name": "DeepL",
+      "url": "https://www.deepl.com/translator",
+      "desc": "翻译工具",
+      "badge": "DL",
+      "color": "#2563eb"
+    },
+    {
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "desc": "手绘白板",
+      "badge": "EX",
+      "color": "#ec4899"
+    },
+    {
+      "name": "Everything",
+      "url": "https://www.voidtools.com/zh-cn/",
+      "desc": "文件搜索",
+      "badge": "Ev",
+      "color": "#f97316"
+    }
+  ],
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI 助手",
+      "icon": "AI",
+      "color": "#8b5cf6",
+      "desc": "问答、搜索、创作与办公助手",
+      "items": [
+        {
+          "name": "豆包",
+          "url": "https://www.doubao.com/",
+          "desc": "字节跳动旗下 AI 助手，支持问答、写作、识图与语音。",
+          "tags": ["国内", "综合"],
+          "badge": "豆"
+        },
+        {
+          "name": "Kimi",
+          "url": "https://www.kimi.com/",
+          "desc": "长文本阅读与资料整理见长的 AI 助手。",
+          "tags": ["国内", "长文本"],
+          "badge": "K"
+        },
+        {
+          "name": "DeepSeek",
+          "url": "https://chat.deepseek.com/",
+          "desc": "深度推理、代码与数学问答表现优秀的 AI 助手。",
+          "tags": ["国内", "推理"],
+          "badge": "DS"
+        },
+        {
+          "name": "通义千问",
+          "url": "https://www.qianwen.com/",
+          "desc": "阿里出品的全能型 AI 助手，覆盖办公与学习场景。",
+          "tags": ["国内", "综合"],
+          "badge": "千"
+        },
+        {
+          "name": "腾讯元宝",
+          "url": "https://yuanbao.tencent.com/",
+          "desc": "腾讯 AI 助手，支持公众号内容检索与文件解读。",
+          "tags": ["国内", "搜索"],
+          "badge": "元"
+        },
+        {
+          "name": "秘塔 AI 搜索",
+          "url": "https://metaso.cn/",
+          "desc": "无广告、带来源引用的 AI 搜索引擎。",
+          "tags": ["搜索", "无广告"],
+          "badge": "秘"
+        },
+        {
+          "name": "即梦 AI",
+          "url": "https://jimeng.jianying.com/ai-tool/home",
+          "desc": "一站式图片与视频 AI 创作平台。",
+          "tags": ["图片", "视频"],
+          "badge": "梦"
+        },
+        {
+          "name": "可灵 AI",
+          "url": "https://klingai.com/",
+          "desc": "快手旗下视频生成模型，适合短片与创意视频。",
+          "tags": ["视频", "创作"],
+          "badge": "可"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "开发与云服务",
+      "icon": "</>",
+      "color": "#0ea5e9",
+      "desc": "代码托管、文档、部署与调试",
+      "items": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/",
+          "desc": "全球最大的代码托管与开源协作平台。",
+          "tags": ["代码托管", "开源"],
+          "badge": "GH"
+        },
+        {
+          "name": "Cloudflare Dashboard",
+          "url": "https://dash.cloudflare.com/",
+          "desc": "域名解析、CDN、Workers 与 Pages 管理后台。",
+          "tags": ["部署", "CDN"],
+          "badge": "CF"
+        },
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/",
+          "desc": "前端项目一键部署与预览平台。",
+          "tags": ["部署", "前端"],
+          "badge": "V"
+        },
+        {
+          "name": "Stack Overflow",
+          "url": "https://stackoverflow.com/",
+          "desc": "程序员问答社区，常见报错大多能在这里找到思路。",
+          "tags": ["问答", "排错"],
+          "badge": "SO"
+        },
+        {
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/zh-CN/",
+          "desc": "权威的 Web 技术文档，覆盖 HTML、CSS 与 JavaScript。",
+          "tags": ["文档", "Web"],
+          "badge": "MDN"
+        },
+        {
+          "name": "菜鸟教程",
+          "url": "https://www.runoob.com/",
+          "desc": "中文编程入门教程，适合快速查语法和示例。",
+          "tags": ["教程", "入门"],
+          "badge": "RUN"
+        },
+        {
+          "name": "Can I use",
+          "url": "https://caniuse.com/",
+          "desc": "查询浏览器特性兼容性的常用数据库。",
+          "tags": ["兼容性", "前端"],
+          "badge": "CUI"
+        },
+        {
+          "name": "Regex101",
+          "url": "https://regex101.com/",
+          "desc": "在线正则表达式调试与解释工具。",
+          "tags": ["正则", "调试"],
+          "badge": ".*"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "设计与素材",
+      "icon": "✎",
+      "color": "#ec4899",
+      "desc": "界面设计、图片素材与配色",
+      "items": [
+        {
+          "name": "Figma",
+          "url": "https://www.figma.com/",
+          "desc": "在线协作界面设计与原型工具。",
+          "tags": ["UI", "协作"],
+          "badge": "F"
+        },
+        {
+          "name": "Canva 可画",
+          "url": "https://www.canva.cn/",
+          "desc": "模板丰富的在线平面设计工具。",
+          "tags": ["海报", "模板"],
+          "badge": "C"
+        },
+        {
+          "name": "稿定设计",
+          "url": "https://www.gaoding.com/",
+          "desc": "适合电商、新媒体与日常海报的在线设计平台。",
+          "tags": ["海报", "电商"],
+          "badge": "稿"
+        },
+        {
+          "name": "阿里巴巴矢量图标库",
+          "url": "https://www.iconfont.cn/",
+          "desc": "海量中文矢量图标与图标项目管理工具。",
+          "tags": ["图标", "矢量"],
+          "badge": "ICO"
+        },
+        {
+          "name": "Unsplash",
+          "url": "https://unsplash.com/",
+          "desc": "高质量免费摄影图片素材站。",
+          "tags": ["图片", "免费"],
+          "badge": "U"
+        },
+        {
+          "name": "Pexels",
+          "url": "https://www.pexels.com/zh-cn/",
+          "desc": "免费图片与视频素材库，支持中文检索。",
+          "tags": ["图片", "视频"],
+          "badge": "P"
+        },
+        {
+          "name": "Coolors",
+          "url": "https://coolors.co/",
+          "desc": "快速生成、调整和收藏配色方案。",
+          "tags": ["配色", "灵感"],
+          "badge": "Co"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "name": "效率办公",
+      "icon": "▤",
+      "color": "#f59e0b",
+      "desc": "文档协作、白板、流程与待办",
+      "items": [
+        {
+          "name": "飞书",
+          "url": "https://www.feishu.cn/",
+          "desc": "文档、表格、会议与即时沟通一体化办公平台。",
+          "tags": ["协作", "文档"],
+          "badge": "飞"
+        },
+        {
+          "name": "腾讯文档",
+          "url": "https://docs.qq.com/",
+          "desc": "在线文档与表格协作，适合多人同时编辑。",
+          "tags": ["文档", "表格"],
+          "badge": "腾"
+        },
+        {
+          "name": "WPS 云文档",
+          "url": "https://www.kdocs.cn/",
+          "desc": "兼容 Office 格式的在线文档与云存储。",
+          "tags": ["文档", "Office"],
+          "badge": "W"
+        },
+        {
+          "name": "Notion",
+          "url": "https://www.notion.com/",
+          "desc": "把笔记、知识库、任务与数据库放在一起的 workspace。",
+          "tags": ["笔记", "知识库"],
+          "badge": "N"
+        },
+        {
+          "name": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "desc": "手绘风格在线白板，适合架构图和头脑风暴。",
+          "tags": ["白板", "画图"],
+          "badge": "EX"
+        },
+        {
+          "name": "幕布",
+          "url": "https://mubu.com/",
+          "desc": "大纲笔记一键转思维导图，整理思路很方便。",
+          "tags": ["大纲", "思维导图"],
+          "badge": "幕"
+        },
+        {
+          "name": "ProcessOn",
+          "url": "https://www.processon.com/",
+          "desc": "在线流程图、思维导图与原型图协作工具。",
+          "tags": ["流程图", "思维导图"],
+          "badge": "PO"
+        },
+        {
+          "name": "滴答清单",
+          "url": "https://dida365.com/",
+          "desc": "跨平台待办、日程与习惯管理工具。",
+          "tags": ["待办", "日程"],
+          "badge": "滴"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "name": "系统与工具",
+      "icon": "⚙",
+      "color": "#10b981",
+      "desc": "装机、文件、硬件检测与截图",
+      "items": [
+        {
+          "name": "Everything",
+          "url": "https://www.voidtools.com/zh-cn/",
+          "desc": "极速文件搜索工具，输入关键词即出结果。",
+          "tags": ["搜索", "Windows"],
+          "badge": "Ev"
+        },
+        {
+          "name": "Rufus",
+          "url": "https://rufus.ie/zh/",
+          "desc": "轻量启动盘制作工具，装系统常用。",
+          "tags": ["启动盘", "装机"],
+          "badge": "R"
+        },
+        {
+          "name": "Ventoy",
+          "url": "https://www.ventoy.net/cn/index.html",
+          "desc": "把多个 ISO 放进一个 U 盘，启动时自由选择。",
+          "tags": ["启动盘", "多系统"],
+          "badge": "V"
+        },
+        {
+          "name": "7-Zip",
+          "url": "https://www.7-zip.org/",
+          "desc": "开源、免费、无广告的压缩解压工具。",
+          "tags": ["压缩", "开源"],
+          "badge": "7z"
+        },
+        {
+          "name": "Geek Uninstaller",
+          "url": "https://geekuninstaller.com/",
+          "desc": "彻底卸载软件并清理残留注册表项。",
+          "tags": ["卸载", "清理"],
+          "badge": "Ge"
+        },
+        {
+          "name": "CrystalDiskInfo",
+          "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+          "desc": "查看硬盘健康状态、温度和 SMART 信息。",
+          "tags": ["硬盘", "检测"],
+          "badge": "CD"
+        },
+        {
+          "name": "MSI Afterburner",
+          "url": "https://www.msi.com/Landing/afterburner/graphics-cards",
+          "desc": "显卡超频、风扇曲线与游戏内性能监控。",
+          "tags": ["显卡", "监控"],
+          "badge": "AB"
+        },
+        {
+          "name": "Snipaste",
+          "url": "https://www.snipaste.com/",
+          "desc": "截图与贴图工具，支持标注和取色。",
+          "tags": ["截图", "桌面"],
+          "badge": "Sn"
+        }
+      ]
+    },
+    {
+      "id": "eve",
+      "name": "EVE Online",
+      "icon": "E",
+      "color": "#f43f5e",
+      "desc": "欧服常用市场、击杀、星图与装配数据",
+      "items": [
+        {
+          "name": "EVE Online 官网",
+          "url": "https://www.eveonline.com/",
+          "desc": "EVE Online 官方新闻、更新公告与账号入口。",
+          "tags": ["官方", "官网"],
+          "badge": "EVE"
+        },
+        {
+          "name": "EVE University Wiki",
+          "url": "https://wiki.eveuniversity.org/",
+          "desc": "最全面的英文 EVE 百科，任务、舰船与机制都能查。",
+          "tags": ["百科", "教程"],
+          "badge": "EU"
+        },
+        {
+          "name": "zKillboard",
+          "url": "https://zkillboard.com/",
+          "desc": "击杀榜、KB 查询、舰船阵亡装配与活动统计。",
+          "tags": ["击杀", "KB"],
+          "badge": "zK"
+        },
+        {
+          "name": "Dotlan EVE Maps",
+          "url": "https://evemaps.dotlan.net/",
+          "desc": "星图、星系跳跃数、主权与活动热力图。",
+          "tags": ["星图", "主权"],
+          "badge": "DL"
+        },
+        {
+          "name": "Janice",
+          "url": "https://janice.e-351.com/",
+          "desc": "常用估价与库存整理工具，粘贴列表即可估值。",
+          "tags": ["估价", "库存"],
+          "badge": "J"
+        },
+        {
+          "name": "EVE Ref",
+          "url": "https://everef.net/",
+          "desc": "EVE 物品、蓝图、技能与市场数据的开放查询站。",
+          "tags": ["数据库", "查询"],
+          "badge": "ER"
+        },
+        {
+          "name": "Fuzzwork Market",
+          "url": "https://market.fuzzwork.co.uk/",
+          "desc": "市场历史价格、物品与制造数据查询。",
+          "tags": ["市场", "历史"],
+          "badge": "FW"
+        },
+        {
+          "name": "EVE Workbench",
+          "url": "https://eveworkbench.com/",
+          "desc": "制造、采矿、运输与市场机会分析工具。",
+          "tags": ["制造", "分析"],
+          "badge": "EW"
+        },
+        {
+          "name": "Adam4EVE",
+          "url": "https://www.adam4eve.eu/",
+          "desc": "市场统计、价差与交易机会分析。",
+          "tags": ["市场", "统计"],
+          "badge": "A4"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "name": "学习与阅读",
+      "icon": "◫",
+      "color": "#6366f1",
+      "desc": "课程、社区、博客与翻译",
+      "items": [
+        {
+          "name": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "desc": "中文视频社区，学习教程和兴趣内容都很丰富。",
+          "tags": ["视频", "学习"],
+          "badge": "B"
+        },
+        {
+          "name": "中国大学 MOOC",
+          "url": "https://www.icourse163.org/",
+          "desc": "国内高校免费在线课程平台。",
+          "tags": ["课程", "高校"],
+          "badge": "MOOC"
+        },
+        {
+          "name": "Coursera",
+          "url": "https://www.coursera.org/",
+          "desc": "全球高校与企业课程，部分课程可免费旁听。",
+          "tags": ["课程", "英文"],
+          "badge": "C"
+        },
+        {
+          "name": "阮一峰的网络日志",
+          "url": "https://www.ruanyifeng.com/blog/",
+          "desc": "科技、编程与学习方法的长文博客。",
+          "tags": ["博客", "科技"],
+          "badge": "阮"
+        },
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/",
+          "desc": "数字生活、效率工具与软件体验内容社区。",
+          "tags": ["数码", "效率"],
+          "badge": "少"
+        },
+        {
+          "name": "知乎",
+          "url": "https://www.zhihu.com/",
+          "desc": "中文问答社区，适合查经验与行业讨论。",
+          "tags": ["问答", "社区"],
+          "badge": "知"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://zh.wikipedia.org/",
+          "desc": "自由开放的在线百科全书。",
+          "tags": ["百科", "资料"],
+          "badge": "W"
+        },
+        {
+          "name": "DeepL 翻译",
+          "url": "https://www.deepl.com/translator",
+          "desc": "翻译质量出色的在线翻译工具。",
+          "tags": ["翻译", "英文"],
+          "badge": "DL"
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "游戏与娱乐",
+      "icon": "▶",
+      "color": "#14b8a6",
+      "desc": "游戏平台、资料库与通关时间",
+      "items": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/",
+          "desc": "PC 游戏平台、商店与创意工坊。",
+          "tags": ["PC", "平台"],
+          "badge": "ST"
+        },
+        {
+          "name": "Epic Games Store",
+          "url": "https://store.epicgames.com/zh-CN/",
+          "desc": "Epic 游戏商店，每周有免费游戏可领。",
+          "tags": ["PC", "商店"],
+          "badge": "E"
+        },
+        {
+          "name": "GOG",
+          "url": "https://www.gog.com/",
+          "desc": "主打无 DRM 的老游戏与经典 PC 游戏。",
+          "tags": ["PC", "经典"],
+          "badge": "GOG"
+        },
+        {
+          "name": "itch.io",
+          "url": "https://itch.io/",
+          "desc": "独立游戏、Game Jam 与实验性小游戏的聚集地。",
+          "tags": ["独立游戏", "下载"],
+          "badge": "itch"
+        },
+        {
+          "name": "ProtonDB",
+          "url": "https://www.protondb.com/",
+          "desc": "查询 Steam 游戏在 Linux / Steam Deck 上的兼容情况。",
+          "tags": ["兼容性", "Steam Deck"],
+          "badge": "PDB"
+        },
+        {
+          "name": "PCGamingWiki",
+          "url": "https://www.pcgamingwiki.com/",
+          "desc": "PC 游戏修复、存档位置、宽屏与性能问题百科。",
+          "tags": ["排错", "百科"],
+          "badge": "PCG"
+        },
+        {
+          "name": "HowLongToBeat",
+          "url": "https://howlongtobeat.com/",
+          "desc": "查询游戏主线与全收集大概需要多少小时。",
+          "tags": ["时长", "参考"],
+          "badge": "HLB"
+        }
+      ]
+    }
+  ]
+}
