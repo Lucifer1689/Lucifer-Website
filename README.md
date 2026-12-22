@@ -2,7 +2,9 @@
 
 一个纯静态的常用网址导航 / 工具箱，类似「刘明野的工具箱」的目录站结构：左侧分类、工具卡片、全局搜索、深浅主题、移动端适配。
 
-网站完全免费托管：GitHub 仓库 + Cloudflare Pages，无需服务器、数据库、域名或 ICP 备案。
+网站完全免费托管：GitHub 仓库 + GitHub Pages，无需服务器、数据库、域名或 ICP 备案。
+
+当前访问地址：<https://lucifer1689.github.io/Lucifer-Website/>
 
 ## 目录结构
 
@@ -48,16 +50,16 @@ python -m http.server 8080
 
 ## 部署
 
-Cloudflare Pages 连接本 GitHub 仓库即可：
+当前已通过 GitHub Pages 自动部署：仓库 `Settings → Pages` 中选择 `Deploy from a branch`，分支 `main`、目录 `/ (root)`。推送到 `main` 后会自动更新。
+
+如果以后想换用 Cloudflare Pages，连接本 GitHub 仓库并设置：
 
 - Framework preset：`None`
 - Build command：留空
 - Build output directory：`/`
 
-也可以直接把本目录上传到任意静态托管（GitHub Pages、Vercel、Netlify 等）。
-
 ## 说明
 
 - 纯静态站点，无登录、无数据库、无服务端逻辑。
 - 部分海外站点在中国大陆访问可能不稳定。
-- 免费二级域名（`*.pages.dev`）不能用于 ICP 备案。
+- GitHub Pages 免费二级域名不能绑定自定义根域名的 ICP 备案。
